@@ -12,3 +12,11 @@ Here, UA = unaspirated, UV = unvoiced, A = aspirated, V = voiced.
 |Dental|ত|থ|দ|ধ|ন|ল|স|
 |Labial|প|ফ|ব|ভ|ম|ব|\-|
 
+|Extended|
+|--|
+|হ|
+|ৎ|
+|ং| 
+|ঃ| 
+|ঁ|
+
