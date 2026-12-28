@@ -2,6 +2,24 @@
 
 ## Bangla consonants
 
+Coming from Brahmi and Tamil, Bengali consonants are slightly tough to generalize.
+
+There is a modifier called Nuqta that changes the pronunciation of a consonant. They are actively used in Hindi to write foreign words. It's fairly uncommon to see them in Bengali; exceptions include writing the Zee in "Zee Network" in certain adeverts (জ়ি) and [Hormuz as in "the Strait of Hormuz" (হরমুজ়).](https://www.anandabazar.com/world/us-officials-claim-iran-fired-projectile-at-cargo-ship-passing-through-strait-of-hormuz-dgtl/cid/1695627)
+
+The only way people see them are in the form of the letters ড়, ঢ়, র, and য়. Among these, র can be safely ignored here because:
+
+1. It can already be neatly fit inside the arrangement for the Brahmi script (image given below)
+2. It is not a letter born out of Vidyasagar's reform.
+
+<img width="597" height="369" alt="image" src="https://github.com/user-attachments/assets/b0924e73-5df6-4995-864e-2744c156c15b" />
+
+Source: The World's Writing Systems, the chapter on the Brahmi script by Salomon
+
+The three remaining letters (ড়, ঢ়, য়) pose a significant headache when one tries to put that inside the consonants.
+
+1. When these letters put under a separate row/group, we will have to consider every vacant space in each of the columns. That way, almost all of the places will have to be accounted for when thinking about CoarseValidity. This makes it inefficient. I personally couldn't think of some other technique that would change the column-oriented nature of CoarseValidity to something row-oriented.
+
+
 Here, UA = unaspirated, UV = unvoiced, A = aspirated, V = voiced.
 
 |Places of Articulation|UA UV|A UV|UA V|A V|Nasals|Liquids|Sibilants|
