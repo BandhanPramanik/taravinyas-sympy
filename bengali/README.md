@@ -11,7 +11,7 @@ The only way people see them are in the form of the letters ড়, ঢ়, র, and �
 1. It can already be neatly fit inside the arrangement for the Brahmi script (image given below)
 2. It is not a letter born out of Vidyasagar's reform.
 
-<img width="597" height="369" alt="image" src="https://github.com/user-attachments/assets/b0924e73-5df6-4995-864e-2744c156c15b" />
+<img width="597" height="369" alt="image" src="https://github.com/user-attachments/assets/1d120593-f20e-45f8-9743-2cfdc592a842" />
 
 Source: The World's Writing Systems, the chapter on the Brahmi script by Salomon
 
